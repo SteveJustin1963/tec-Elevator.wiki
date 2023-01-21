@@ -4,7 +4,8 @@ of elevators dates back to ancient civilizations, where simple hoist systems wer
 
 ## Traffic
 - In 1901, Charles G. Darrach proposed the first formula to determine elevator service. 
-- In 1908, Reginald P. Bolton published the first book on the subject and developed a chart to determine the number of elevators needed for a building. - - In 1920, Howard B. Cook presented a paper that marked the first time a member of the elevator industry offered a mathematical means of determining elevator service. 
+- In 1908, Reginald P. Bolton published the first book on the subject and developed a chart to determine the number of elevators needed for a building. 
+- In 1920, Howard B. Cook presented a paper that marked the first time a member of the elevator industry offered a mathematical means of determining elevator service. 
 - In 1923, Bassett Jones published an article on calculating the average stop count for elevators using probability theory. 
 - In 1967, Strakosch wrote an eight step method for finding the efficiency of a system. 
 - In 1975, Barney and Dos Santos developed the Round Trip Time (RTT) formula, which is still used today. 
