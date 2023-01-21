@@ -3,7 +3,12 @@
 of elevators dates back to ancient civilizations, where simple hoist systems were used to lift goods and people. The first documented use of a lift was in 236 BC in the Greek city of Alexandria, where a hoist was used to lift water to the city's water tank. The first modern elevator was patented by Elisha Otis in 1852. He designed a safety mechanism that would prevent the elevator from falling if the hoisting cable broke. This made elevators safer and more practical for use in buildings. Over the next few decades, elevator technology advanced, and elevators became a common feature in commercial and residential buildings. Today, elevators are an integral part of modern architecture and are used in a wide range of buildings, including skyscrapers, hospitals, and shopping centers.
 
 ## Traffic
-In 1901, Charles G. Darrach proposed the first formula to determine elevator service. In 1908, Reginald P. Bolton published the first book on the subject and developed a chart to determine the number of elevators needed for a building. In 1920, Howard B. Cook presented a paper that marked the first time a member of the elevator industry offered a mathematical means of determining elevator service. In 1923, Bassett Jones published an article on calculating the average stop count for elevators using probability theory. In 1967, Strakosch wrote an eight step method for finding the efficiency of a system. In 1975, Barney and Dos Santos developed the Round Trip Time (RTT) formula, which is still used today. In 1990, Peters published a paper titled “Lift Traffic Analysis: Formulae for the General Case” which developed a new formula for mixed traffic patterns.
+- In 1901, Charles G. Darrach proposed the first formula to determine elevator service. 
+- In 1908, Reginald P. Bolton published the first book on the subject and developed a chart to determine the number of elevators needed for a building. - - In 1920, Howard B. Cook presented a paper that marked the first time a member of the elevator industry offered a mathematical means of determining elevator service. 
+- In 1923, Bassett Jones published an article on calculating the average stop count for elevators using probability theory. 
+- In 1967, Strakosch wrote an eight step method for finding the efficiency of a system. 
+- In 1975, Barney and Dos Santos developed the Round Trip Time (RTT) formula, which is still used today. 
+- In 1990, Peters published a paper titled “Lift Traffic Analysis: Formulae for the General Case” which developed a new formula for mixed traffic patterns.
 
 ## Maths
 ## Darrach's formula 
